@@ -1,5 +1,7 @@
 # Finding Induction Heads in GPT-2 Small
 
+Google Colab link: [notebook](https://colab.research.google.com/drive/1p1wcHedZRDtjlF5hoq48SJxlr1HxJIQr?usp=sharing)
+
 A beginner mechanistic interpretability project: locating and testing the **induction circuit** in GPT-2 small using [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens).
 
 > **Scope.** This project replicates the induction-head analysis from [ARENA 1.2](https://learn.arena.education/chapter1_transformer_interp/) and [Olsson et al. (2022)](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html) on GPT-2 small, and extends it with mean ablation, composition scores and targeted ablation between the previous-token head and the induction heads, which the tutorial only runs on a 2-layer toy model.
