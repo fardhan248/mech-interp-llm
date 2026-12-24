@@ -138,14 +138,6 @@ Nevertheless, the induction scores for 5.1 and 5.5 do not drop to zero (decreasi
 - The OV (copying) part of the induction heads was not analyzed
 - The per-token log prob and attention-pattern plots come from a single sequence
 
-## How to run
-
-```bash
-pip install transformer_lens circuitsvis einops jaxtyping plotly
-```
-
-Open `mech_interp_gpt2_small.ipynb` and run all cells (GPU recommended for the ablation step).
-
 ## References
 
 - Elhage et al. (2021). *A Mathematical Framework for Transformer Circuits.* Transformer Circuits Thread.
